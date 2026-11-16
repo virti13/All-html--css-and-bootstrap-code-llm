@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Animal Safari</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-smooth-scroll="true" tabindex="0">
+
+    <!-- Header -->
+    <div class="container-fluid bg-success text-white text-center p-4">
+        <h1>My Animal Safari 🦁</h1>
+        <p>Explore the World of Animals!</p>
+    </div>
+
+    <!-- Carousel -->
+    <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <div class="bg-success text-white text-center p-5">
+                    <h2>🌳 Forest Habitat</h2>
+                    <p>Discover lions, elephants and monkeys.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="bg-primary text-white text-center p-5">
+                    <h2>🌊 Ocean Habitat</h2>
+                    <p>Explore dolphins, sharks and turtles.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="bg-warning text-dark text-center p-5">
+                    <h2>🏜️ Desert Habitat</h2>
+                    <p>Meet camels, snakes and desert foxes.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Previous Button -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <!-- Next Button -->
+        <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+
+    <!-- Scrollspy Navbar -->
+    <nav id="navbar" class="navbar navbar-dark bg-dark sticky-top">
+        <div class="container justify-content-center">
+            <ul class="nav nav-pills">
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#forest">Forest</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#ocean">Ocean</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#desert">Desert</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Forest Section -->
+    <div id="forest" class="container-fluid bg-success text-white p-5">
+        <h2>🌳 Forest Animals</h2>
+        <p>Forests are home to lions, elephants, monkeys, tigers and many beautiful birds.</p>
+    </div>
+
+    <!-- Ocean Section -->
+    <div id="ocean" class="container-fluid bg-primary text-white p-5">
+        <h2>🌊 Ocean Animals</h2>
+        <p>Oceans are home to dolphins, sharks, whales, turtles and colourful fish.</p>
+    </div>
+
+    <!-- Desert Section -->
+    <div id="desert" class="container-fluid bg-warning text-dark p-5">
+        <h2>🏜️ Desert Animals</h2>
+        <p>Deserts are home to camels, snakes, lizards and desert foxes.</p>
+    </div>
+
+    <!-- Footer -->
+    <div class="container-fluid bg-dark text-white text-center p-3">
+        <h4>Thank You for Visiting My Animal Safari!</h4>
+    </div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
