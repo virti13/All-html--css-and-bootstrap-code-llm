@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Favourite Person</title>
+</head>
+
+<body>
+
+    <h2>My Favourite Person</h2>
+
+    <p id="name"></p>
+    <p id="age"></p>
+    <p id="hobby"></p>
+    <p id="city"></p>
+    <p id="message"></p>
+
+    <script>
+
+        // Creating an object
+        let person = {
+            name: "Virat Kohli",
+            age: 38,
+            hobby: "Playing Cricket",
+            city: "Delhi",
+            favourite: "He is my favourite cricketer."
+        };
+
+        // Displaying object values
+        document.getElementById("name").innerHTML = "Name: " + person.name;
+
+        document.getElementById("age").innerHTML = "Age: " + person.age;
+
+        document.getElementById("hobby").innerHTML = "Hobby: " + person.hobby;
+
+        document.getElementById("city").innerHTML = "City: " + person.city;
+
+        document.getElementById("message").innerHTML = person.favourite;
+
+    </script>
+
+</body>
+
+</html>

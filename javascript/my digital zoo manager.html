@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Digital Zoo Manager</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eaf7ff;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #26734d;
+        }
+
+        #zoo {
+            border: 2px solid #26734d;
+            width: 350px;
+            margin: 20px auto;
+            padding: 15px;
+            border-radius: 12px;
+            background: white;
+        }
+
+        .zone {
+            border: 1px solid #26734d;
+            margin: 10px 0;
+            padding: 12px;
+            border-radius: 8px;
+            text-align: left;
+            background: #f0fff4;
+        }
+
+        button {
+            background: #26734d;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #145c38;
+        }
+
+        #status {
+            color: #26734d;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Digital Zoo Manager</h1>
+
+    <p>Click the button to manage your digital zoo!</p>
+
+    <div id="zoo">
+
+        <h2>Zoo Information</h2>
+
+        <div class="zone">
+            🦁 Mammal Zone: <span id="mammals"></span>
+        </div>
+
+        <div class="zone">
+            🐦 Bird Zone: <span id="birds"></span>
+        </div>
+
+        <div class="zone">
+            🐊 Reptile Zone: <span id="reptiles"></span>
+        </div>
+
+        <div class="zone">
+            Total Animals: <span id="total"></span>
+        </div>
+
+        <div class="zone">
+            Zoo Manager: <span id="manager"></span>
+        </div>
+
+    </div>
+
+    <button onclick="manageZoo()">Manage My Zoo!</button>
+
+    <p id="status"></p>
+
+    <script>
+
+        function manageZoo() {
+
+            // Task 1: Add animals to the Mammal Zone
+            document.getElementById("mammals").innerHTML =
+                "Lion, Elephant, Tiger";
+
+            // Task 2: Add animals to the Bird Zone
+            document.getElementById("birds").innerHTML =
+                "Parrot, Peacock, Eagle";
+
+            // Task 3: Add animals to the Reptile Zone
+            document.getElementById("reptiles").innerHTML =
+                "Snake, Crocodile, Turtle";
+
+            // Task 4: Display the total number of animals
+            document.getElementById("total").innerHTML = "9";
+
+            // Task 5: Display the zoo manager's name
+            document.getElementById("manager").innerHTML = "Rahul";
+
+            // Task 6: Change the zoo background colour
+            document.getElementById("zoo").style.backgroundColor =
+                "lightyellow";
+
+            // Task 7: Display the page title
+            document.getElementById("status").innerHTML =
+                document.title + " is successfully managed!";
+        }
+
+    </script>
+
+</body>
+
+</html>
